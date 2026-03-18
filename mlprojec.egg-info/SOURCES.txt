@@ -1,0 +1,8 @@
+README.md
+setup.py
+mlprojec.egg-info/PKG-INFO
+mlprojec.egg-info/SOURCES.txt
+mlprojec.egg-info/dependency_links.txt
+mlprojec.egg-info/requires.txt
+mlprojec.egg-info/top_level.txt
+src/__init__.py
