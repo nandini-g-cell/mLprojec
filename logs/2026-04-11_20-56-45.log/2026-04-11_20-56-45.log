@@ -1,0 +1,8 @@
+[2026-04-11 20:56:49,067] root - INFO - Entered the data ingestion method or component
+[2026-04-11 20:56:49,071] root - INFO - Read the dataset as dataframe
+[2026-04-11 20:56:49,083] root - INFO - Train test split initiated
+[2026-04-11 20:56:49,095] root - INFO - Ingestion of the data is completed
+[2026-04-11 20:56:49,133] root - INFO - Read train and test data completed
+[2026-04-11 20:56:49,133] root - INFO - Obtaining preprocessing object
+[2026-04-11 20:56:49,133] root - INFO - Categorical columns encoding completed
+[2026-04-11 20:56:49,133] root - INFO - Numerical columns standard scaling completed
